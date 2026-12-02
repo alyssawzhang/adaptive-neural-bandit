@@ -1,6 +1,5 @@
-# Neural Bandit++ extension: Adaptive optimization for NeuralBandit
-
-**Author:** [Your name; provide UNI privately if required by the course]  
+# Alyssa Zhang (awz2109): Neural Bandit++ Extension
+  
 **Course:** Deep Learning for Data Science  
 **Base paper:** NeuralBandit (Allesiardo, Féraud & Bouneffouf, ICONIP 2014)  
 **Research paper:** [paper.pdf](paper.pdf)
