@@ -29,7 +29,7 @@ The original paper reports that its committee methods can require 75,000–350,0
 
 ## 4. Setup and how to run my code
 
-**Environment:** Python 3.13 recommended (the original Colab outputs show Python 3.13 paths), JAX 0.11.1, NVIDIA GPU on Linux with a compatible CUDA 12 driver. See [`requirements.txt`](requirements.txt). The original Colab outputs identify JAX and CUDA but do not record the full environment; scikit-learn 1.8.0 is a selected compatibility pin, not a recovered original version. For other accelerators see the [official JAX installation guide](https://docs.jax.dev/en/latest/installation.html). CPU-only execution is possible using CPU JAX in place of the CUDA requirement, but is not recommended at this scale.
+**Environment:** Python 3.13 recommended, JAX 0.11.1, NVIDIA GPU on Linux with a compatible CUDA 12 driver. See [`requirements.txt`](requirements.txt). The original Colab outputs identify JAX and CUDA but do not record the full environment; scikit-learn 1.8.0 is a selected compatibility pin, not a recovered original version. For other accelerators see the [official JAX installation guide](https://docs.jax.dev/en/latest/installation.html). CPU-only execution is possible using CPU JAX in place of the CUDA requirement, but is not recommended at this scale.
 
 From the root of a local clone (or a Colab GPU runtime terminal):
 
